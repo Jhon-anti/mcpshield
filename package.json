@@ -1,0 +1,44 @@
+{
+  "name": "mcpshield",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP security firewall, secret redactor, prompt-injection & tool-poisoning auditor, context token tax analyzer, and live stdio JSON-RPC proxy.",
+  "main": "./src/index.js",
+  "bin": {
+    "mcpshield": "./bin/mcpshield.js"
+  },
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "firewall",
+    "prompt-injection",
+    "tool-poisoning",
+    "secret-redaction",
+    "sarif",
+    "stdio-proxy",
+    "ai-security"
+  ],
+  "author": "Jhon Silva <silvajhonpro1997@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jhon-anti/mcpshield.git"
+  },
+  "homepage": "https://jhon-anti.github.io/mcpshield/",
+  "bugs": {
+    "url": "https://github.com/Jhon-anti/mcpshield/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "public/",
+    "README.md",
+    "LICENSE"
+  ]
+}
