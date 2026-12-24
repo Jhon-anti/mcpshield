@@ -106,6 +106,9 @@ npm test
 - **Open-Source MIT Core (`$0`)**: Full 28-rule scanner, secret redactor, live stdio firewall proxy, SARIF exporter, and browser playground ([MIT License](./LICENSE)).
 - **Pro CI/SARIF Policy Pack (`$49` one-time)**: Pre-built GitHub Actions SARIF PR gate, custom org secret regex & allowlist policy pack, pre-commit hook + Docker MCP hardening templates, and priority rule updates.
   - **Polar.sh Checkout**: [Buy Pro Policy Pack ($49) on Polar.sh](https://buy.polar.sh/polar_cl_OFPTZaba3rvU3devSXknj4fA3bGpcPJs4OcUR3vaihb)
+  - **Pay with USDT (BNB Smart Chain / BEP-20)**: [Instant Web3 Checkout — 49 USDT](https://jhon-anti.github.io/pay/?sku=mcpshield-pro&amount=49)
   - **Instant Direct Order**: [Order Pro Pack ($49) via Email](mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Pro%20License)
 - **Team & Enterprise Policy Pack (`$129`, up to 10 seats)**: Org-wide SARIF baseline suppression, signed MCP tool allowlists, and maintainer onboarding ([Order Team Pack](mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Team%20License)).
   - **Polar.sh Checkout**: [Buy Team & Enterprise Pack ($129) on Polar.sh](https://buy.polar.sh/polar_cl_b1TyDj3OdwSek015SrDZOs2z3T53HoxjB43fV3HkseT)
+  - **Pay with USDT (BNB Smart Chain / BEP-20)**: [Instant Web3 Checkout — 129 USDT](https://jhon-anti.github.io/pay/?sku=mcpshield-team&amount=129)
+- **Enterprise Full-Stack Suite (`200 USDT` BEP-20)**: MCPShield Enterprise + A11yForge Audit Pack + SolSentinel + async architecture review ([Pay 200 USDT on BNB Smart Chain](https://jhon-anti.github.io/pay/?sku=full-suite-200&amount=200)).
