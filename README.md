@@ -106,9 +106,14 @@ npm test
 - **Open-Source MIT Core (`$0`)**: Full 28-rule scanner, secret redactor, live stdio firewall proxy, SARIF exporter, and browser playground ([MIT License](./LICENSE)).
 - **Pro CI/SARIF Policy Pack (`$49` one-time)**: Pre-built GitHub Actions SARIF PR gate, custom org secret regex & allowlist policy pack, pre-commit hook + Docker MCP hardening templates, and priority rule updates.
   - **Polar.sh Checkout**: [Buy Pro Policy Pack ($49) on Polar.sh](https://buy.polar.sh/polar_cl_OFPTZaba3rvU3devSXknj4fA3bGpcPJs4OcUR3vaihb)
-  - **Pay with USDT (BNB Smart Chain / BEP-20)**: [Instant Web3 Checkout — 49 USDT](https://jhon-anti.github.io/pay/?sku=mcpshield-pro&amount=49)
+  - **Pay with USDT (BEP20 — BNB Smart Chain)**: [Pay 49 USDT (BEP20)](https://jhon-anti.github.io/pay/?sku=mcpshield-pro&amount=49)
   - **Instant Direct Order**: [Order Pro Pack ($49) via Email](mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Pro%20License)
 - **Team & Enterprise Policy Pack (`$129`, up to 10 seats)**: Org-wide SARIF baseline suppression, signed MCP tool allowlists, and maintainer onboarding ([Order Team Pack](mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Team%20License)).
   - **Polar.sh Checkout**: [Buy Team & Enterprise Pack ($129) on Polar.sh](https://buy.polar.sh/polar_cl_b1TyDj3OdwSek015SrDZOs2z3T53HoxjB43fV3HkseT)
-  - **Pay with USDT (BNB Smart Chain / BEP-20)**: [Instant Web3 Checkout — 129 USDT](https://jhon-anti.github.io/pay/?sku=mcpshield-team&amount=129)
-- **Enterprise Full-Stack Suite (`200 USDT` BEP-20)**: MCPShield Team (10 seats) + A11yForge Agency (10 seats) + SIATGuard Estudio + priority 1-site audit ([Pay 200 USDT on BNB Smart Chain](https://jhon-anti.github.io/pay/?sku=full-bundle-200&amount=200)).
+  - **Pay with USDT (BEP20 — BNB Smart Chain)**: [Pay 129 USDT (BEP20)](https://jhon-anti.github.io/pay/?sku=mcpshield-team&amount=129)
+- **Full-Stack All-Access Bundle (`200 USDT`, BEP20)**: MCPShield Team (10 seats) + A11yForge Agency (10 seats) + SIATGuard Estudio Contable + priority 1-site audit & patch sprint.
+  - **Pay with USDT (BEP20 — BNB Smart Chain)**: [Pay 200 USDT (BEP20)](https://jhon-anti.github.io/pay/?sku=full-bundle-200&amount=200)
+
+**Direct USDT (BEP20 — BNB Smart Chain only) Settlement Details:**
+- **Recipient wallet**: `0x61515a25cbb855ff66851c8699fdcaf3b5d5fc5b` (BNB Smart Chain / BEP20 only — do not send via TRC20/ERC20)
+- **Official BSC USDT contract**: `0x55d398326f99059fF775485246999027B3197955` (18 decimals)
