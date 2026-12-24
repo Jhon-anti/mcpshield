@@ -720,6 +720,76 @@
       color: var(--text-secondary);
     }
 
+    .tier-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .tier-actions .btn {
+      width: 100%;
+    }
+
+    .btn-usdt {
+      background: #115e59;
+      color: #ffffff;
+      border-color: #115e59;
+    }
+
+    .btn-usdt:hover {
+      background: #134e4a;
+      border-color: #134e4a;
+      color: #ffffff;
+    }
+
+    .usdt-panel {
+      margin-top: 20px;
+      background: var(--bg-surface);
+      border: 2px solid #115e59;
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+
+    .usdt-panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .usdt-panel-title {
+      margin: 0 0 4px;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+    }
+
+    .usdt-panel-desc {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .usdt-meta {
+      margin: 14px 0 0;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .usdt-meta code {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 4px;
+      overflow-wrap: anywhere;
+    }
+
     footer.site-footer {
       background: var(--bg-surface);
       border-top: 1px solid var(--border);
@@ -899,7 +969,7 @@
 
     <section id="pricing" class="section-block" aria-labelledby="pricing-heading">
       <h2 id="pricing-heading" class="section-heading">Developer Licensing &amp; CI/CD Policy Packs</h2>
-      <p class="section-sub">The core CLI, 28-rule auditor, secret redactor, SARIF exporter, and live stdio proxy are MIT open-source forever. Upgrade for CI/CD enforcement packs.</p>
+      <p class="section-sub">The core CLI, 28-rule auditor, secret redactor, SARIF exporter, and live stdio proxy are MIT open-source forever. Upgrade for CI/CD enforcement packs via Polar.sh or direct USDT (BEP20 — BNB Smart Chain).</p>
       <div class="pricing-grid">
         <article class="tier-card">
           <div>
@@ -927,14 +997,21 @@
             </ul>
           </div>
           <div>
-            <a
-              class="btn btn-primary checkout-trigger"
-              data-tier="pro"
-              data-polar-url="https://buy.polar.sh/polar_cl_OFPTZaba3rvU3devSXknj4fA3bGpcPJs4OcUR3vaihb"
-              data-paddle-url=""
-              href="mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Pro%20License&body=Hi%20Jhon%2C%20I%27d%20like%20to%20order%20the%20MCPShield%20Pro%20CI%2FSARIF%20Policy%20Pack%20(%2449)."
-            >Get Pro Pack ($49)</a>
-            <p class="tier-note">Polar.sh / Paddle instant checkout slot + direct license delivery.</p>
+            <div class="tier-actions">
+              <a
+                class="btn btn-primary checkout-trigger"
+                data-tier="pro"
+                data-polar-url="https://buy.polar.sh/polar_cl_OFPTZaba3rvU3devSXknj4fA3bGpcPJs4OcUR3vaihb"
+                data-paddle-url=""
+                href="mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Pro%20License&body=Hi%20Jhon%2C%20I%27d%20like%20to%20order%20the%20MCPShield%20Pro%20CI%2FSARIF%20Policy%20Pack%20(%2449)."
+              >Get Pro Pack ($49)</a>
+              <a
+                class="btn btn-usdt"
+                href="https://jhon-anti.github.io/pay/?sku=mcpshield-pro&amp;amount=49"
+                aria-label="Pay with USDT (BEP20) — 49 USDT, BNB Smart Chain, Pro Policy Pack"
+              >Pay with USDT (BEP20) — 49 USDT</a>
+            </div>
+            <p class="tier-note">Polar.sh card checkout or direct USDT (BEP20 — BNB Smart Chain) + license delivery.</p>
           </div>
         </article>
 
@@ -950,17 +1027,42 @@
             </ul>
           </div>
           <div>
-            <a
-              class="btn btn-secondary checkout-trigger"
-              data-tier="team"
-              data-polar-url="https://buy.polar.sh/polar_cl_b1TyDj3OdwSek015SrDZOs2z3T53HoxjB43fV3HkseT"
-              data-paddle-url=""
-              href="mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Team%20License&body=Hi%20Jhon%2C%20I%27d%20like%20to%20order%20the%20MCPShield%20Team%20Policy%20Pack%20(%24129)."
-            >Get Team Pack ($129)</a>
-            <p class="tier-note">Invoice, Polar.sh, or Paddle order fulfillment.</p>
+            <div class="tier-actions">
+              <a
+                class="btn btn-secondary checkout-trigger"
+                data-tier="team"
+                data-polar-url="https://buy.polar.sh/polar_cl_b1TyDj3OdwSek015SrDZOs2z3T53HoxjB43fV3HkseT"
+                data-paddle-url=""
+                href="mailto:silvajhonpro1997@gmail.com?subject=MCPShield%20Team%20License&body=Hi%20Jhon%2C%20I%27d%20like%20to%20order%20the%20MCPShield%20Team%20Policy%20Pack%20(%24129)."
+              >Get Team Pack ($129)</a>
+              <a
+                class="btn btn-usdt"
+                href="https://jhon-anti.github.io/pay/?sku=mcpshield-team&amp;amount=129"
+                aria-label="Pay with USDT (BEP20) — 129 USDT, BNB Smart Chain, Team and Enterprise Pack"
+              >Pay with USDT (BEP20) — 129 USDT</a>
+            </div>
+            <p class="tier-note">Invoice, Polar.sh card checkout, or direct USDT (BEP20 — BNB Smart Chain) fulfillment.</p>
           </div>
         </article>
       </div>
+
+      <aside class="usdt-panel" aria-labelledby="usdt-bundle-heading">
+        <div class="usdt-panel-head">
+          <div>
+            <h3 id="usdt-bundle-heading" class="usdt-panel-title">Full-Stack All-Access Bundle — 200 USDT (BEP20)</h3>
+            <p class="usdt-panel-desc">MCPShield Team (10 seats) + A11yForge Agency (10 seats) + SIATGuard Estudio Contable + priority 1-site audit &amp; patch sprint. Direct on-chain settlement with zero external trackers.</p>
+          </div>
+          <a
+            class="btn btn-usdt"
+            href="https://jhon-anti.github.io/pay/?sku=full-bundle-200&amp;amount=200"
+            aria-label="Pay with USDT (BEP20) — 200 USDT, BNB Smart Chain, Full-Stack All-Access Bundle"
+          >Pay with USDT (BEP20) — 200 USDT</a>
+        </div>
+        <p class="usdt-meta">
+          <strong>Direct USDT (BNB Smart Chain / BEP20 only):</strong> Recipient wallet <code>0x61515a25cbb855ff66851c8699fdcaf3b5d5fc5b</code><br>
+          <strong>Official BSC USDT contract:</strong> <code>0x55d398326f99059fF775485246999027B3197955</code> (18 decimals — do not send via TRC20/ERC20).
+        </p>
+      </aside>
     </section>
   </main>
 
